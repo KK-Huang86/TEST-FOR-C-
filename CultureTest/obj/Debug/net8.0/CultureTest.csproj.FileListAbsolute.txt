@@ -1,0 +1,15 @@
+C:\Users\im0204\Desktop\TEST-C#\CultureTest\bin\Debug\net8.0\CultureTest.exe
+C:\Users\im0204\Desktop\TEST-C#\CultureTest\bin\Debug\net8.0\CultureTest.deps.json
+C:\Users\im0204\Desktop\TEST-C#\CultureTest\bin\Debug\net8.0\CultureTest.runtimeconfig.json
+C:\Users\im0204\Desktop\TEST-C#\CultureTest\bin\Debug\net8.0\CultureTest.dll
+C:\Users\im0204\Desktop\TEST-C#\CultureTest\bin\Debug\net8.0\CultureTest.pdb
+C:\Users\im0204\Desktop\TEST-C#\CultureTest\obj\Debug\net8.0\CultureTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\im0204\Desktop\TEST-C#\CultureTest\obj\Debug\net8.0\CultureTest.AssemblyInfoInputs.cache
+C:\Users\im0204\Desktop\TEST-C#\CultureTest\obj\Debug\net8.0\CultureTest.AssemblyInfo.cs
+C:\Users\im0204\Desktop\TEST-C#\CultureTest\obj\Debug\net8.0\CultureTest.csproj.CoreCompileInputs.cache
+C:\Users\im0204\Desktop\TEST-C#\CultureTest\obj\Debug\net8.0\CultureTest.sourcelink.json
+C:\Users\im0204\Desktop\TEST-C#\CultureTest\obj\Debug\net8.0\CultureTest.dll
+C:\Users\im0204\Desktop\TEST-C#\CultureTest\obj\Debug\net8.0\refint\CultureTest.dll
+C:\Users\im0204\Desktop\TEST-C#\CultureTest\obj\Debug\net8.0\CultureTest.pdb
+C:\Users\im0204\Desktop\TEST-C#\CultureTest\obj\Debug\net8.0\CultureTest.genruntimeconfig.cache
+C:\Users\im0204\Desktop\TEST-C#\CultureTest\obj\Debug\net8.0\ref\CultureTest.dll
